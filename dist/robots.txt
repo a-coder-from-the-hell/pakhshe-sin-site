@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /cart
+Disallow: /api/
+
+Sitemap: https://pakhshesin.ir/sitemap.xml
